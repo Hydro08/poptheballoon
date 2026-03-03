@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POP THE BALLOONS</title>
+    <link
+      rel="icon"
+      href="images/icon/icon-ptb.png"
+      type="image/png"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="stylesheet" href="css/hover.css" />
+    <link rel="stylesheet" href="css/keyframes.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="headerPage">
+      <h1 id="pop">POP</h1>
+      <h1 id="the">THE</h1>
+      <h1 id="balloon">BALLOON</h1>
+    </header>
+    <main id="mainPage">
+      <section class="first-sect" id="firstSect">
+        <div id="balloon-bg"></div>
+        <div class="home-ui">
+          <div class="home-tagline-header">
+            <p class="home-tagline" id="homeTagline">Don't Miss a Balloon!</p>
+          </div>
+          <div class="home-button-container">
+            <button class="big-button start-btn" id="startBtn">
+              PLAY <br />
+              ▶
+            </button>
+            <button class="small-button tutorial-btn" id="tutorialBtn">
+              TUTORIAL <br />
+              🎯
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- GAME AREA -->
+      <section class="second-sect" id="secondSect">
+        <div class="main-game-area-header">
+          <button class="back-to-home-btn" id="backToHomeBtn">Back</button>
+          <button class="restart-game-btn" id="restartGameBtn">Restart</button>
+          <h1>Highscore: <span id="highScoreText">0</span></h1>
+          <h1>Score: <span id="scoreText">0</span></h1>
+        </div>
+        <div class="main-game-area-content">
+          <div class="main-message" id="mainMessage">
+            <p id="mainMessageP">
+              🎈 Pop the balloons. <br />
+              Avoid the bombs! <br />
+              Press OK when ready!
+            </p>
+            <button id="mainOkayBtn">Okay</button>
+          </div>
+          <div class="game-start-timer" id="gameStartTimer">
+            <p class="timer-text" id="timerText">3</p>
+          </div>
+          <img
+            src="images/ingame-balloon/blue.png"
+            alt="blue-balloon"
+            class="safe-balloon"
+            id="blueBalloon"
+          />
+          <img
+            src="images/ingame-balloon/gray.png"
+            alt="gray-balloon"
+            class="safe-balloon"
+            id="grayBalloon"
+          />
+          <img
+            src="images/ingame-balloon/green.png"
+            alt="green-balloon"
+            class="safe-balloon"
+            id="greenBalloon"
+          />
+          <img
+            src="images/ingame-balloon/orange.png"
+            alt="orange-balloon"
+            class="safe-balloon"
+            id="orangeBalloon"
+          />
+          <img
+            src="images/ingame-balloon/pink.png"
+            alt="pink-balloon"
+            class="safe-balloon"
+            id="pinkBalloon"
+          />
+          <img
+            src="images/ingame-balloon/red.png"
+            alt="red-balloon"
+            class="safe-balloon"
+            id="redBalloon"
+          />
+          <img
+            src="images/ingame-balloon/white.png"
+            alt="white-balloon"
+            class="safe-balloon"
+            id="whiteBalloon"
+          />
+          <img
+            src="images/ingame-balloon/yellow.png"
+            alt="yellow-balloon"
+            class="safe-balloon"
+            id="yellowBalloon"
+          />
+          <img
+            src="images/ingame-balloon/bomb-black.png"
+            alt="bomb-black"
+            class="bomb-balloon"
+            id="bombBlack"
+          />
+          <img
+            src="images/ingame-balloon/bomb-blue.png"
+            alt="bomb-blue"
+            class="bomb-balloon"
+            id="bombBlue"
+          />
+          <img
+            src="images/ingame-balloon/bomb-white.png"
+            alt="bomb-white"
+            class="bomb-balloon"
+            id="bombWhite"
+          />
+          <img
+            src="images/ingame-balloon/bomb-yellow.png"
+            alt="bomb-yellow"
+            class="bomb-balloon"
+            id="bombYellow"
+          />
+        </div>
+      </section>
+      <!-- TUTORIAL AREA -->
+      <section class="third-sect" id="thirdSect">
+        <div class="tutorial-header">
+          <h1>T U T O R I A L</h1>
+        </div>
+        <div class="tutorial-game-area">
+          <div class="tutorial-game-area-header">
+            <button id="tutorialBackHomeBtn">Back To Home</button>
+            <h1>Score: <span id="tutorialScore">0</span></h1>
+          </div>
+          <div class="tutorial-game-area-content">
+            <img
+              src="images/home-balloon/balloon-red.png"
+              alt="red-balloon"
+              class="tutorial-balloon"
+              id="tutorialBalloon"
+            />
+            <img
+              src="images/home-balloon/black-bomb.png"
+              alt="black-balloon"
+              class="tutorial-dead-balloon"
+              id="tutorialDeadlyBalloon"
+            />
+            <div class="tutorial-message" id="tutorialMessage">
+              <p id="tutorialMessageP"></p>
+              <div class="tutorial-message-button-area">
+                <button id="tutorialBackBtn">Back</button>
+                <button id="tutorialNextBtn">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <audio src="sound/pop.mp3" id="popSound"></audio>
+      <audio src="sound/bomb.mp3" id="bombSound"></audio>
+    </main>
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>
